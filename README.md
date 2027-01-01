@@ -6,17 +6,17 @@
 
 </div>
 
-## 🎯 Mission
+##  Mission
 
 I want to turn repetitive, real-world work into software that does it reliably. I'm a B.Com (Hons) graduate and entrepreneur, now pursuing an online BS in Data Science and Applications from IIT Madras.
 
-## 🧠 System Architecture
+##  System Architecture
 
 <div align="center">
 <img src="assets/maa.svg" width="100%" alt="MAA, in development: a master orchestrator delegates to brand intelligence, strategy, content, ads, lead generation, WhatsApp automation and customer support agents">
 </div>
 
-## 🚀 Deployed & In Progress
+##  Deployed & In Progress
 
 ### MAA: Marketing Autonomous Agent
 - **Problem:** digital marketing is spread across many separate tasks.
@@ -36,7 +36,7 @@ I want to turn repetitive, real-world work into software that does it reliably. 
 - **Tech:** Python, Flask, YouTube Data API
 - **Status:** early version, search endpoint
 
-## 🛠️ Tech Arsenal
+##  Tech Arsenal
 
 **AI:** ML fundamentals
 
@@ -54,18 +54,18 @@ I want to turn repetitive, real-world work into software that does it reliably. 
 
 <img src="https://skillicons.dev/icons?i=git,github" alt="Git, GitHub">
 
-## 📡 Currently Training On
+##  Currently Training On
 
 API development, backend engineering, ETL, Apache Spark and Apache Airflow.
 
-## 🐍 GitHub Activity
+##  GitHub Activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/laksh1509/laksh1509/output/snake-dark.svg">
   <img width="100%" src="https://raw.githubusercontent.com/laksh1509/laksh1509/output/snake.svg" alt="Animation of a snake moving through my GitHub contribution graph">
 </picture>
 
-## 📬 Open a Channel
+##  Open a Channel
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/laksh-w-5911791b3/)
 [![Email](https://img.shields.io/badge/Email-Write_to_me-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lakshwadhawan.15@gmail.com)
