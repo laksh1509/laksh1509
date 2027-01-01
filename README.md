@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Laksh Wadhawan. I build AI and automation systems that solve real problems. Animated neural network.">
+<img src="hero.svg" width="100%" alt="Laksh Wadhawan. I build AI and automation systems that solve real problems. Animated neural network.">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=8B5CF6&center=true&vCenter=true&width=420&lines=AI+%26+automation+builder;Backend+engineer+in+training;Data+Science+student" alt="AI and automation builder, backend engineer in training, Data Science student">
 
@@ -13,7 +13,7 @@ I want to turn repetitive, real-world work into software that does it reliably. 
 ##  System Architecture
 
 <div align="center">
-<img src="assets/maa.svg" width="100%" alt="MAA, in development: a master orchestrator delegates to brand intelligence, strategy, content, ads, lead generation, WhatsApp automation and customer support agents">
+<img src="maa.svg" width="100%" alt="MAA, in development: a master orchestrator delegates to brand intelligence, strategy, content, ads, lead generation, WhatsApp automation and customer support agents">
 </div>
 
 ##  Deployed & In Progress
