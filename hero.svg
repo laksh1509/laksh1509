@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" aria-label="Laksh Wadhawan: building AI and automation systems that solve real problems">
+<title>Laksh Wadhawan: building AI and automation systems that solve real problems</title>
+<style>text{font-family:ui-monospace,SFMono-Regular,Consolas,Menlo,monospace}.w{fill:none;stroke:#8B5CF6;stroke-opacity:.35;stroke-width:2}.p{fill:none;stroke:#22D3EE;stroke-width:4;stroke-linecap:round;stroke-dasharray:6 94;animation:f 3s linear infinite}@keyframes f{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.p{animation:none}}</style>
+<rect width="800" height="420" rx="20" fill="#0A1230"/>
+<path class="w" d="M110 60L300 45"/><path class="p" pathLength="100" style="animation-delay:-0.0s" d="M110 60L300 45"/>
+<path class="w" d="M110 60L300 145"/><path class="p" pathLength="100" style="animation-delay:-0.37s" d="M110 60L300 145"/>
+<path class="w" d="M110 120L300 95"/><path class="p" pathLength="100" style="animation-delay:-0.74s" d="M110 120L300 95"/>
+<path class="w" d="M110 120L300 195"/><path class="p" pathLength="100" style="animation-delay:-1.1099999999999999s" d="M110 120L300 195"/>
+<path class="w" d="M110 180L300 45"/><path class="p" pathLength="100" style="animation-delay:-1.48s" d="M110 180L300 45"/>
+<path class="w" d="M110 180L300 145"/><path class="p" pathLength="100" style="animation-delay:-1.85s" d="M110 180L300 145"/>
+<path class="w" d="M300 45L500 45"/><path class="p" pathLength="100" style="animation-delay:-2.2199999999999998s" d="M300 45L500 45"/>
+<path class="w" d="M300 45L500 145"/><path class="p" pathLength="100" style="animation-delay:-2.59s" d="M300 45L500 145"/>
+<path class="w" d="M300 95L500 95"/><path class="p" pathLength="100" style="animation-delay:-2.96s" d="M300 95L500 95"/>
+<path class="w" d="M300 95L500 195"/><path class="p" pathLength="100" style="animation-delay:-0.33000000000000007s" d="M300 95L500 195"/>
+<path class="w" d="M300 145L500 45"/><path class="p" pathLength="100" style="animation-delay:-0.7000000000000002s" d="M300 145L500 45"/>
+<path class="w" d="M300 145L500 145"/><path class="p" pathLength="100" style="animation-delay:-1.0700000000000003s" d="M300 145L500 145"/>
+<path class="w" d="M300 195L500 95"/><path class="p" pathLength="100" style="animation-delay:-1.4399999999999995s" d="M300 195L500 95"/>
+<path class="w" d="M300 195L500 195"/><path class="p" pathLength="100" style="animation-delay:-1.8099999999999996s" d="M300 195L500 195"/>
+<path class="w" d="M500 45L690 60"/><path class="p" pathLength="100" style="animation-delay:-2.1799999999999997s" d="M500 45L690 60"/>
+<path class="w" d="M500 45L690 180"/><path class="p" pathLength="100" style="animation-delay:-2.55s" d="M500 45L690 180"/>
+<path class="w" d="M500 95L690 120"/><path class="p" pathLength="100" style="animation-delay:-2.92s" d="M500 95L690 120"/>
+<path class="w" d="M500 145L690 60"/><path class="p" pathLength="100" style="animation-delay:-0.29000000000000004s" d="M500 145L690 60"/>
+<path class="w" d="M500 145L690 180"/><path class="p" pathLength="100" style="animation-delay:-0.6600000000000001s" d="M500 145L690 180"/>
+<path class="w" d="M500 195L690 120"/><path class="p" pathLength="100" style="animation-delay:-1.0300000000000002s" d="M500 195L690 120"/>
+<circle cx="110" cy="60" r="9" fill="#0A1230" stroke="#22D3EE" stroke-width="3"/>
+<circle cx="110" cy="120" r="9" fill="#0A1230" stroke="#22D3EE" stroke-width="3"/>
+<circle cx="110" cy="180" r="9" fill="#0A1230" stroke="#22D3EE" stroke-width="3"/>
+<circle cx="300" cy="45" r="9" fill="#0A1230" stroke="#8B5CF6" stroke-width="3"/>
+<circle cx="300" cy="95" r="9" fill="#0A1230" stroke="#8B5CF6" stroke-width="3"/>
+<circle cx="300" cy="145" r="9" fill="#0A1230" stroke="#8B5CF6" stroke-width="3"/>
+<circle cx="300" cy="195" r="9" fill="#0A1230" stroke="#8B5CF6" stroke-width="3"/>
+<circle cx="500" cy="45" r="9" fill="#0A1230" stroke="#8B5CF6" stroke-width="3"/>
+<circle cx="500" cy="95" r="9" fill="#0A1230" stroke="#8B5CF6" stroke-width="3"/>
+<circle cx="500" cy="145" r="9" fill="#0A1230" stroke="#8B5CF6" stroke-width="3"/>
+<circle cx="500" cy="195" r="9" fill="#0A1230" stroke="#8B5CF6" stroke-width="3"/>
+<circle cx="690" cy="60" r="9" fill="#0A1230" stroke="#22D3EE" stroke-width="3"/>
+<circle cx="690" cy="120" r="9" fill="#0A1230" stroke="#22D3EE" stroke-width="3"/>
+<circle cx="690" cy="180" r="9" fill="#0A1230" stroke="#22D3EE" stroke-width="3"/>
+<text x="400" y="285" font-size="56" fill="#EAF2FF" text-anchor="middle" font-weight="700">Laksh Wadhawan</text>
+<text x="400" y="335" font-size="28" fill="#22D3EE" text-anchor="middle" >I build AI and automation systems</text>
+<text x="400" y="375" font-size="28" fill="#22D3EE" text-anchor="middle" >that solve real problems.</text>
+</svg>

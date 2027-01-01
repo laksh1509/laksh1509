@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" width="800" height="700" role="img" aria-label="MAA architecture: a master orchestrator delegating to seven agents: brand intelligence, strategy, content, ads, lead generation, WhatsApp automation and customer support. In development.">
+<title>MAA architecture: a master orchestrator delegating to seven agents: brand intelligence, strategy, content, ads, lead generation, WhatsApp automation and customer support. In development.</title>
+<style>text{font-family:ui-monospace,SFMono-Regular,Consolas,Menlo,monospace}.w{fill:none;stroke:#8B5CF6;stroke-opacity:.35;stroke-width:2}.p{fill:none;stroke:#22D3EE;stroke-width:4;stroke-linecap:round;stroke-dasharray:6 94;animation:f 3s linear infinite}@keyframes f{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.p{animation:none}}</style>
+<rect width="800" height="700" rx="20" fill="#0A1230"/>
+<text x="400" y="48" font-size="28" fill="#EAF2FF" text-anchor="middle" font-weight="700">MAA: Marketing Autonomous Agent</text>
+<text x="400" y="80" font-size="22" fill="#9FB0D0" text-anchor="middle" >In development</text>
+<path class="w" d="M400 190V280H320"/><path class="p" pathLength="100" style="animation-delay:-0.0s" d="M400 190V280H320"/>
+<path class="w" d="M400 190V280H480"/><path class="p" pathLength="100" style="animation-delay:-0.45s" d="M400 190V280H480"/>
+<path class="w" d="M400 190V390H320"/><path class="p" pathLength="100" style="animation-delay:-0.9s" d="M400 190V390H320"/>
+<path class="w" d="M400 190V390H480"/><path class="p" pathLength="100" style="animation-delay:-1.35s" d="M400 190V390H480"/>
+<path class="w" d="M400 190V500H320"/><path class="p" pathLength="100" style="animation-delay:-1.8s" d="M400 190V500H320"/>
+<path class="w" d="M400 190V500H480"/><path class="p" pathLength="100" style="animation-delay:-2.25s" d="M400 190V500H480"/>
+<path class="w" d="M400 190V590"/><path class="p" pathLength="100" style="animation-delay:-2.7s" d="M400 190V590"/>
+<rect x="210" y="105" width="380" height="90" rx="16" fill="#16204A" stroke="#22D3EE" stroke-width="3"/>
+<text x="400" y="145" font-size="26" fill="#EAF2FF" text-anchor="middle" >Master</text>
+<text x="400" y="175" font-size="26" fill="#EAF2FF" text-anchor="middle" >orchestrator</text>
+<rect x="40" y="240" width="280" height="80" rx="14" fill="#101A3D" stroke="#8B5CF6" stroke-width="2"/>
+<text x="180" y="275" font-size="26" fill="#EAF2FF" text-anchor="middle" >Brand</text>
+<text x="180" y="304" font-size="26" fill="#EAF2FF" text-anchor="middle" >intelligence</text>
+<rect x="480" y="240" width="280" height="80" rx="14" fill="#101A3D" stroke="#8B5CF6" stroke-width="2"/>
+<text x="620" y="289" font-size="26" fill="#EAF2FF" text-anchor="middle" >Strategy</text>
+<rect x="40" y="350" width="280" height="80" rx="14" fill="#101A3D" stroke="#8B5CF6" stroke-width="2"/>
+<text x="180" y="399" font-size="26" fill="#EAF2FF" text-anchor="middle" >Content</text>
+<rect x="480" y="350" width="280" height="80" rx="14" fill="#101A3D" stroke="#8B5CF6" stroke-width="2"/>
+<text x="620" y="399" font-size="26" fill="#EAF2FF" text-anchor="middle" >Ads</text>
+<rect x="40" y="460" width="280" height="80" rx="14" fill="#101A3D" stroke="#8B5CF6" stroke-width="2"/>
+<text x="180" y="495" font-size="26" fill="#EAF2FF" text-anchor="middle" >Lead</text>
+<text x="180" y="524" font-size="26" fill="#EAF2FF" text-anchor="middle" >generation</text>
+<rect x="480" y="460" width="280" height="80" rx="14" fill="#101A3D" stroke="#8B5CF6" stroke-width="2"/>
+<text x="620" y="495" font-size="26" fill="#EAF2FF" text-anchor="middle" >WhatsApp</text>
+<text x="620" y="524" font-size="26" fill="#EAF2FF" text-anchor="middle" >automation</text>
+<rect x="260" y="590" width="280" height="80" rx="14" fill="#101A3D" stroke="#8B5CF6" stroke-width="2"/>
+<text x="400" y="625" font-size="26" fill="#EAF2FF" text-anchor="middle" >Customer</text>
+<text x="400" y="654" font-size="26" fill="#EAF2FF" text-anchor="middle" >support</text>
+</svg>
